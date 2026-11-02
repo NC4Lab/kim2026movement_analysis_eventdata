@@ -10,7 +10,7 @@ Install R before setting up Python; the `rpy2` package requires an existing R in
 
 ### 2. Clone this repository
 ```bash
-git clone https://github.com/annieek/kim2026movement_analysis_eventdata.git
+git clone https://github.com/NC4Lab/kim2026movement_analysis_eventdata.git
 cd kim2026movement_analysis_eventdata
 ```
 
