@@ -1,0 +1,6 @@
+"Metric","n","AIC (Gamma)","AIC (lognormal)","Delta AIC","Preferred"
+"Start Error","1,535","14573.8","14916.1","-342.3","gamma"
+"Lighthouse (LH) Error","1,535","15593.7","15889.9","-296.2","gamma"
+"Cabin Error","1,535","15732.5","16147.3","-414.8","gamma"
+"Start-LH Error","1,535","14858.7","15148.8","-290.1","gamma"
+"LH-Cabin Error","1,535","14768.1","15028.8","-260.8","gamma"

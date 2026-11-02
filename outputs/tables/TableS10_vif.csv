@@ -1,0 +1,11 @@
+"Specification","Metric","Age (centred)","Block (centred)","Sex","Education (z)","Corsi span (z)","Age group"
+"Continuous age","Start Error","1.45","1.00","1.01","1.48","1.40",NA
+"","Lighthouse (LH) Error","1.46","1.00","1.01","1.48","1.41",NA
+"","Cabin Error","1.46","1.00","1.01","1.48","1.40",NA
+"","Start-LH Error","1.46","1.00","1.01","1.48","1.40",NA
+"","LH-Cabin Error","1.46","1.00","1.01","1.49","1.40",NA
+"Binary age","Start Error",NA,"1.00","1.01","1.38","1.39","1.28"
+"","Lighthouse (LH) Error",NA,"1.00","1.01","1.38","1.39","1.28"
+"","Cabin Error",NA,"1.00","1.01","1.38","1.39","1.29"
+"","Start-LH Error",NA,"1.00","1.01","1.38","1.39","1.28"
+"","LH-Cabin Error",NA,"1.00","1.00","1.38","1.39","1.28"

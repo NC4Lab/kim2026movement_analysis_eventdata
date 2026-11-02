@@ -1,0 +1,25 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# R
+renv/library/
+renv/staging/
+renv/python/
+.Rproj.user/
+.Rhistory
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Outputs
+outputs/*.csv
+
+# Data
+data/
+
+# Office lock files
+~$*

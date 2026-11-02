@@ -1,0 +1,6 @@
+"Metric","Start Error","Lighthouse (LH) Error","Cabin Error","Start-LH Error","LH-Cabin Error"
+"Start Error","1.00","","","",""
+"Lighthouse (LH) Error","-.25","1.00","","",""
+"Cabin Error",".13",".27","1.00","",""
+"Start-LH Error",".02","-.02","-.01","1.00",""
+"LH-Cabin Error","-.11","-.08","-.17",".86","1.00"

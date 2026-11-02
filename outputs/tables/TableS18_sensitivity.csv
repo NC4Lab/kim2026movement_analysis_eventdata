@@ -1,0 +1,6 @@
+"Specification","n participants","n trials","Ratio","95% CI","p","p Holm"
+"Unadjusted (primary)",54,"1,535","1.54","[1.20, 1.99]","< .001",".004"
+"Completers only",49,"1,444","1.64","[1.25, 2.15]","< .001","—"
+"Adjusted (sex, education, Corsi)",54,"1,535","1.47","[1.09, 1.97]",".011","—"
+"Adjusted + gaming experience",54,"1,535","1.26","[0.92, 1.72]",".157","—"
+"Adjusted + VR experience",54,"1,535","1.40","[1.03, 1.90]",".032","—"
