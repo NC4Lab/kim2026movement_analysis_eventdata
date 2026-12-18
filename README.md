@@ -28,7 +28,8 @@ renv::restore()
 ```
 
 ### 5. Data
-The data are deposited on Borealis, the Canadian Dataverse Repository: <BOREALIS DOI>
+The data are deposited on Borealis, the Canadian Dataverse Repository:
+https://doi.org/10.5683/SP4/UPKMRQ
 
 1. Download the dataset in its **original file format**. Borealis also makes
    tab-delimited (`.tab`) copies of spreadsheets and CSV files; those will not
