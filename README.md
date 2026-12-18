@@ -28,13 +28,27 @@ renv::restore()
 ```
 
 ### 5. Data
-Data are available from the corresponding author upon request.
+The data are deposited on Borealis, the Canadian Dataverse Repository: <BOREALIS DOI>
 
-To run the analysis, place the data files in a `data/` folder at the top level of this repository:
-- vr_task_data/ (all event data JSON files)
-- VR_Participant_Data.xlsx
-- sun_users.csv
-- manual_misclick_trials.csv
+1. Download the dataset in its **original file format**. Borealis also makes
+   tab-delimited (`.tab`) copies of spreadsheets and CSV files; those will not
+   work, because the notebook reads `VR_Participant_Data.xlsx` and the two `.csv`
+   files by name.
+2. Create a `data/` folder at the top level of this repository and copy the
+   contents of the downloaded dataset into it, so that it looks like this:
+   ```
+   data/
+     vr_task_data/                 EventData_*.json session logs
+     VR_Participant_Data.xlsx
+     sun_users.csv
+     manual_misclick_trials.csv
+   ```
+   `vr_task_data/` in the deposit also holds the `ContinuousData_*.bin` files
+   (about 1.5 GB). This notebook does not read them, so you can leave them out;
+   they are used by
+   [kim2026movement_analysis_continuousdata](https://github.com/NC4Lab/kim2026movement_analysis_continuousdata).
+
+`data/` is listed in `.gitignore`, so the data are never committed.
 
 ### 6. Run the notebook
 From this folder, with `.venv` activated, launch `jupyter lab` or `jupyter notebook` and open `vr_analysis.ipynb`.
